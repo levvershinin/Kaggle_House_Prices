@@ -1,2 +1,4 @@
 house-prices-advanced-regression-techniques/
 .ipynb_checkpoints/
+.idea/
+.DS_Store
